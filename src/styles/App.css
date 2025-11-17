@@ -1,0 +1,166 @@
+/* ===== GLOBAL THEME COLORS ===== */
+:root {
+  --primary: #4F46E5;      /* Indigo */
+  --accent: #EC4899;       /* Pink */
+  --secondary: #22D3EE;    /* Cyan */
+  --bg: #03070b;           /* Light grey background */
+  --surface: #d2e2f0;      /* White */
+  --text: #0F172A;         /* Dark text */
+  --card: #050404;
+  --muted: #212428;
+}
+
+/* ===== GLOBAL PAGE LAYOUT ===== */
+body {
+  background: var(--bg);
+  font-family: "Inter", sans-serif;
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 28px auto;
+  padding: 18px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.title {
+  font-size: 28px;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ===== CONTROLS ===== */
+.controls {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.search {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #111620;
+  min-width: 220px;
+}
+
+.btn {
+  background: var(--primary);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid rgba(3, 23, 64, 0.12);
+}
+
+/* ===== LAYOUT GRID ===== */
+.main {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 18px;
+}
+
+/* LEFT PANEL */
+.left .tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tab {
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: transparent;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.tab.active {
+  background: linear-gradient(90deg, #eef2ff, #f0f9ff);
+  border-color: rgba(37, 99, 235, 0.12);
+  color: var(--primary);
+}
+
+.form-panel {
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(9, 10, 25, 0.04);
+}
+
+.add-cat {
+  margin-top: 8px;
+}
+
+/* ===== RIGHT PANEL ===== */
+.right {
+  background: var(--card);
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(9, 10, 25, 0.04);
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.list-count {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* ===== FLASHCARD GRID (IMPORTANT PART) ===== */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+  padding: 10px;
+  align-items: start;
+}
+
+/* EMPTY STATE */
+.empty {
+  padding: 36px;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* INPUT FIELDS */
+.input {
+  padding: 9px;
+  border: 1px solid #171a09;
+  border-radius: 8px;
+  font-size: 14px;
+  width: 100%;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
